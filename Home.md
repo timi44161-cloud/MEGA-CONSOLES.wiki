@@ -1,0 +1,3 @@
+Welcome to the MEGA-CONSOLES wiki!
+Mega consoles is an app, in the future a gaming consoles that encourages collaboration among gamers,
+overtime games and gamers have had serial complaints about personalization of games,mod downloading and storage management, the purpose of this app is to fix those issues and encourage gaming as it is supposed to be.After testing out the app please answer this google form will mean a lot https://docs.google.com/forms/d/1ff4WVNGmSUpczJIJ7l2sCR_rBnt4dcoP_T7L5_hJQCA/edit?pli=1
